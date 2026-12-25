@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChoralLife · Case study</title>
+<link rel="icon" type="image/svg+xml" href="/assets/2a3141a5c7aa.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=Inter:wght@400;500&amp;family=Rethink+Sans:wght@600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F5F5}
+a{color:#141414;text-decoration:none}a:hover{color:#1D4ED8}
+.fd{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border-radius:16px;background:#FFFFFF}
+.fd tbody tr:last-child th,.fd tbody tr:last-child td{border-bottom:0}
+@media (max-width:640px){.fd{min-width:0!important}.fd thead{display:none}.fd tr,.fd th,.fd td{display:block;width:auto!important}.fd th[scope=row]{border-bottom:0!important;padding:18px 20px 4px!important}.fd td{padding:0 20px 18px!important}}
+.reef-orb .sw{transform-box:fill-box;transform-origin:50% 100%;animation:reefsway 6s ease-in-out infinite alternate}
+.reef-orb .sw.b{animation-duration:7.5s;animation-delay:-2s}.reef-orb .sw.c{animation-duration:5.2s;animation-delay:-3.4s}
+.reef-orb .fish{animation:reeffish 9s linear infinite}.reef-orb .fish g{animation:reefbob 1.8s ease-in-out infinite alternate}
+@keyframes reefsway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes reeffish{0%{transform:translateX(-30px)}62%{transform:translateX(230px)}100%{transform:translateX(230px)}}
+@keyframes reefbob{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.reef-orb *{animation:none!important}.reef-orb .fish{transform:translateX(100px)}}
+
+:root{--acc:#EE5A45;--soft:#FBE9E4;--ink:#B8382A}
+body{overflow-x:clip}
+.acc-band{position:relative;isolation:isolate}
+.acc-band::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:var(--soft);z-index:-1}
+.acc-band .eyebrow{color:var(--ink)!important;font-weight:500}
+.acc-band + dl{border-top:3px solid var(--acc)!important}
+a:hover{color:var(--ink)}
+.cl-spin{animation:clspin 48s linear infinite}
+@keyframes clspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cl-spin{animation:none}}
+html{scroll-padding-top:96px}.site-head{position:sticky;top:0;z-index:50;transition:transform .3s ease}.site-head.head-hide{transform:translateY(-100%)}.site-head.head-hide:focus-within{transform:none}@media (prefers-reduced-motion:reduce){.site-head{transition:none}}
+@media (max-width:760px){.site-head{grid-template-columns:auto 1fr!important}.site-head .head-g{grid-column:2;grid-row:1;justify-self:end!important}.site-head nav{grid-column:1/-1;justify-self:start!important;justify-content:flex-start!important}}
+.cl-arm{transform-origin:0 0;animation:clarm 7s cubic-bezier(.34,1.7,.6,1) infinite both}@keyframes clarm{0%{transform:scale(0);opacity:0}1.5%{opacity:1}6%,90%{transform:scale(1);opacity:1}97%,100%{transform:scale(1);opacity:0}}.cl-word{display:flex;justify-content:center;font-family:"Rethink Sans",system-ui,sans-serif;font-weight:600;font-size:12.67cqw;line-height:1;color:#1E1E1E;margin-top:3cqw;white-space:nowrap}.cl-c,.cl-o{animation:clfade 7s ease-in-out infinite both}@keyframes clfade{0%,7.86%{opacity:0}14.3%,90%{opacity:1}97%,100%{opacity:0}}.cl-hw{display:inline-grid;grid-template-columns:0fr;animation:clspread 7s ease-in-out infinite both}.cl-hw>.cl-h{min-width:0;display:block}@keyframes clspread{0%,12.1%{grid-template-columns:0fr}17.9%,98%{grid-template-columns:1fr}100%{grid-template-columns:0fr}}.cl-h{animation:cldrop 7s infinite both}@keyframes cldrop{0%,15%{opacity:0;transform:translateY(-.76em);animation-timing-function:ease-in}16.1%{opacity:1}18.64%{transform:translateY(0);animation-timing-function:ease-out}20.45%{transform:translateY(-.19em);animation-timing-function:ease-in}22.27%{transform:translateY(0);animation-timing-function:ease-out}23.18%{transform:translateY(-.0475em);animation-timing-function:ease-in}24.09%{transform:translateY(0);animation-timing-function:ease-out}24.55%{transform:translateY(-.012em);animation-timing-function:ease-in}25%,90%{transform:translateY(0);opacity:1}97%,100%{transform:translateY(0);opacity:0}}@media (prefers-reduced-motion:reduce){.cl-arm,.cl-c,.cl-o,.cl-hw,.cl-h{animation:none}.cl-hw{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+
+<div style="background: #F5F5F5; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 56px)">
+
+<header class="acc-band site-head" style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 24px 0">
+<a href="/" style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px">Gürkay Aydoğmuş</a>
+<a href="/" class="head-g" aria-label="Home" style="display: block; justify-self: center"><svg viewBox="0 0 139.13 256.48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display: block; height: 40px; width: auto"><path fill="#B8382A" d="M124.93,90.55c-.17,28.53-25.26,48.8-60.28,48.58-12.96-.09-15.88-2.04-23.97-2.1-10.37-.07-17.21,4.76-17.26,12.21-.07,11.34,13.86,13.05,52.42,15.58,36.3,2.18,63.47,11.09,63.29,40.92-.17,28.86-28.21,51.05-77.15,50.74C17.9,256.21-.14,236.96,0,213.95c.12-18.16,13.79-28.44,26.45-31.61-9.7-3.63-18.08-11.46-18.01-23.78.09-13.3,11.82-23.28,25.13-26.76-16.17-7.56-27.1-21.9-26.97-40.69.19-29.83,24.94-48.8,59.97-48.58,11.67.07,17.82,2.38,28.84,2.45,10.37.07,17.85-3.79,17.88-7.34,0-1.29-.96-1.94-3.55-1.97-9.4-.06-18.77-5.96-18.69-17.95C91.1,7.66,99.59-.07,111.58,0c12.65.07,21.35,7.58,21.27,19.26-.09,14.91-11.85,27.81-30.67,31.59,15.18,8.53,22.87,22.51,22.77,39.69h-.01ZM36.47,186.61c-15.24-.1-26,10.21-26.1,27.08-.12,19.45,14.69,36.08,51.64,36.31,33.4.2,48.07-13.31,48.18-31.47.13-20.75-24.44-31.6-73.73-31.92h.01ZM91.87,91.32c.16-25.29-6.54-41.87-24.7-41.98-20.1-.13-27,15.39-27.18,41-.15,23.99,6.54,42.19,24.7,42.3,20.1.13,27.02-16.04,27.18-41.33h0Z"></path></svg></a>
+<nav aria-label="Main" style="justify-self: end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 28px; font-size: 15px"><a href="/">← All work</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="acc-band" style="padding: clamp(56px, 8vw, 112px) 0 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px">
+<p class="eyebrow" style="margin: 0; font-size: 15px; color: #555555">Case study · MSc thesis, Istanbul Technical University</p>
+<h1 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(48px, 7vw, 96px); line-height: 1; letter-spacing: -0.04em">ChoralLife</h1>
+<p style="margin: 0; max-width: 760px; font-size: clamp(20px, 2vw, 26px); line-height: 1.4; letter-spacing: -0.01em">A personal practice companion for choir singers, designed from two years of research with the people who sing.</p>
+</div>
+<img class="cl-spin" src="/assets/106e55934824.png" alt="The ChoralLife symbol in coral: four notes turning around a centre" style="flex: 0 0 auto; display: block; width: clamp(160px, 16vw, 220px); height: auto">
+</section>
+
+<dl style="margin: 0 0 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 24px; border-top: 1px solid #DADADA; padding-top: 24px; font-size: 15px">
+<div><dt style="color: #555555">Role</dt><dd style="margin: 4px 0 0">Research, product, UX/UI, brand</dd></div>
+<div><dt style="color: #555555">Timeline</dt><dd style="margin: 4px 0 0">2024–2026</dd></div>
+<div><dt style="color: #555555">Platform</dt><dd style="margin: 4px 0 0">Tablet first, phone and desktop</dd></div>
+<div><dt style="color: #555555">Status</dt><dd style="margin: 4px 0 0">Design concept · <a href="https://choral.life" style="border-bottom: 1px solid currentColor">choral.life ↗</a></dd></div>
+</dl>
+
+<figure style="margin: 0"><video src="/assets/ea4d8f6df9b7.mp4" poster="/assets/198713d6a09d.webp" controls="" playsinline="" preload="metadata" style="display: block; width: 100%; aspect-ratio: 16 / 9; background: #141414; border-radius: 20px"></video><figcaption style="margin-top: 12px; font-size: 13px; color: #555555">The product promo film, 80 seconds long.</figcaption></figure>
+
+<section style="padding-top: clamp(80px, 10vw, 128px); display: flex; flex-wrap: wrap; gap: 32px 64px">
+<h2 style="flex: 0 1 280px; margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.1; letter-spacing: -0.02em">The problem</h2>
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px; max-width: 720px">
+<p style="margin: 0">Rehearsal is a few hours a week. Everything else happens alone, at home: learning your part, finding the score, remembering the conductor’s notes. And the material is scattered across WhatsApp groups, shared drives and email.</p>
+<p style="margin: 0">In the survey, time management came up as the biggest challenge, ahead of organisation and communication gaps. In the five-day probe study, the hard part of preparing wasn’t the singing itself. It was deciding what to focus on, and switching into rehearsal mode.</p>
+<p style="margin: 0">Under that sat quieter things that are rarely named: not knowing who to ask, feeling behind without a formal music education, and hours of preparation the rest of the choir never sees. None of these feel like problems on their own, but together they shape whether people keep coming back.</p>
+<blockquote style="margin: 0; padding: 24px 28px; background: #FFFFFF; border-radius: 16px; font-family: 'Inter Tight', sans-serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.35">“Sometimes I don’t know who to ask, so I just try to figure it out on my own.”<footer style="margin-top: 10px; font-family: Inter, sans-serif; font-size: 14px; color: #555555">Chorister, InstantProbes study · translated from Turkish</footer></blockquote>
+</div>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px)">
+<h2 style="margin: 0 0 12px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); letter-spacing: -0.02em">Research through design</h2>
+<p style="margin: 0 0 32px; max-width: 720px; color: #3A3A3A">As both designer and chorister, I ran a participatory study in four phases. Each one shaped the next.</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px">
+<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #555555">Phase 1 · 2024</span><strong style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 21px">Exploratory survey</strong><span style="font-size: 15px; color: #3A3A3A">78 choristers across Türkiye shared how they prepare between rehearsals, a first map before the deeper phases.</span></li>
+<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #555555">Phase 2 · 2025</span><strong style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 21px">Designer diaries</strong><span style="font-size: 15px; color: #3A3A3A">Notes, sketches and wireframes from my own rehearsals, coded into 9 themes and 8 modules.</span></li>
+<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #555555">Phase 3 · 2025</span><strong style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 21px">InstantProbes</strong><span style="font-size: 15px; color: #3A3A3A">22 volunteers, 5 days, daily prompts in a WhatsApp group, closed with written reflections at rehearsal.</span></li>
+<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #555555">Phase 4 · Dec 2025</span><strong style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 21px">Prototype interviews</strong><span style="font-size: 15px; color: #3A3A3A">9 hour-long sessions with choristers and 2 conductors, updating the prototype between them.</span></li>
+</ol>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px)">
+<h2 style="margin: 0 0 32px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); letter-spacing: -0.02em">From findings to decisions</h2>
+<div style="overflow-x: auto">
+<table class="fd" style="min-width: 640px">
+<thead><tr>
+<th scope="col" style="width: 40%; text-align: left; padding: 18px 24px; font-size: 13px; font-weight: 500; color: #555555; border-bottom: 1px solid #DADADA">What is found</th>
+<th scope="col" style="width: 60%; text-align: left; padding: 18px 24px; font-size: 13px; font-weight: 500; color: #555555; border-bottom: 1px solid #DADADA">What I designed</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; vertical-align: top; padding: 20px 24px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; border-bottom: 1px solid #DADADA">Material is scattered</th><td style="vertical-align: top; padding: 20px 24px; font-size: 16px; color: #3A3A3A; border-bottom: 1px solid #DADADA">Repertoire and Piece info bring scores, MIDI and links into one place. Singers add material themselves, with no conductor setup needed.</td></tr>
+<tr><th scope="row" style="text-align: left; vertical-align: top; padding: 20px 24px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; border-bottom: 1px solid #DADADA">Practice happens alone</th><td style="vertical-align: top; padding: 20px 24px; font-size: 16px; color: #3A3A3A; border-bottom: 1px solid #DADADA">Built for the individual singer: your part comes first, and practice follows the concert schedule.</td></tr>
+<tr><th scope="row" style="text-align: left; vertical-align: top; padding: 20px 24px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; border-bottom: 1px solid #DADADA">“I don’t know where to start”</th><td style="vertical-align: top; padding: 20px 24px; font-size: 16px; color: #3A3A3A; border-bottom: 1px solid #DADADA">Today offers one small step a day: a few bars, a pronunciation, the story of the piece. No streaks, no points.</td></tr>
+<tr><th scope="row" style="text-align: left; vertical-align: top; padding: 20px 24px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; border-bottom: 1px solid #DADADA">Questions go unasked</th><td style="vertical-align: top; padding: 20px 24px; font-size: 16px; color: #3A3A3A; border-bottom: 1px solid #DADADA">Reef, a private assistant that knows your piece, where any question can be asked without judgement.</td></tr>
+<tr><th scope="row" style="text-align: left; vertical-align: top; padding: 20px 24px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; border-bottom: 1px solid #DADADA">Attendance comes in waves</th><td style="vertical-align: top; padding: 20px 24px; font-size: 16px; color: #3A3A3A; border-bottom: 1px solid #DADADA">Progress is private: no comparison, no ranking, and you continue from where you left.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px); display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); letter-spacing: -0.02em">Cutting scope: 8 modules to 5</h2>
+<p style="margin: 0; color: #3A3A3A">The first prototype had eight modules. Testing showed the value was in the singer’s own practice, so choir-level features moved to future directions.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px">
+<span style="background: #141414; color: #F5F5F5; border-radius: 999px; padding: 8px 16px; font-size: 15px">Today</span>
+<span style="background: #141414; color: #F5F5F5; border-radius: 999px; padding: 8px 16px; font-size: 15px">Repertoire</span>
+<span style="background: #141414; color: #F5F5F5; border-radius: 999px; padding: 8px 16px; font-size: 15px">Practice</span>
+<span style="background: #141414; color: #F5F5F5; border-radius: 999px; padding: 8px 16px; font-size: 15px">Calendar</span>
+<span style="background: #141414; color: #F5F5F5; border-radius: 999px; padding: 8px 16px; font-size: 15px">Reef</span>
+</div>
+</div>
+<figure style="flex: 1.2 1 460px; margin: 0"><img src="/assets/0eeaf1e81903.webp" alt="A singer in rehearsal holding a tablet with ChoralLife open, the conductor in the background" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 60%; border-radius: 20px"><figcaption style="margin-top: 12px; font-size: 13px; color: #555555">In rehearsal: the same score and notes come along on the stand.</figcaption></figure>
+</section>
+
+<section style="margin-top: clamp(80px, 10vw, 128px); background: #141414; color: #F5F5F5; border-radius: 24px; padding: clamp(28px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+<svg class="reef-orb" viewBox="0 0 200 200" width="132" height="132" role="img" aria-label="Reef, the assistant: a glass orb with coral and a small fish swimming through" style="display:block;margin:-8px 0 4px -10px">
+<defs><radialGradient id="ro-g" cx="42%" cy="36%" r="70%"><stop offset="0" stop-color="#FFF6F2"></stop><stop offset=".7" stop-color="#FBE9E4"></stop><stop offset="1" stop-color="#F3D3D6"></stop></radialGradient>
+<radialGradient id="ro-h" cx="50%" cy="50%" r="50%"><stop offset=".78" stop-color="#C9B6F2" stop-opacity="0"></stop><stop offset="1" stop-color="#C9B6F2" stop-opacity=".45"></stop></radialGradient>
+<clipPath id="ro-c"><circle cx="100" cy="100" r="78"></circle></clipPath></defs>
+<circle cx="100" cy="100" r="92" fill="#B9A3F0" opacity=".16"></circle>
+<circle cx="100" cy="100" r="80" fill="url(#ro-g)"></circle>
+<g clip-path="url(#ro-c)" fill="none" stroke-linecap="round">
+<path class="sw b" d="M68 190C70 140 80 95 90 50" stroke="#F4BBB0" stroke-width="16"></path>
+<path class="sw" d="M86 192C84 135 88 85 93 54" stroke="#E98A82" stroke-width="13"></path>
+<path class="sw c" d="M113 192C113 145 109 105 106 64" stroke="#F7C6BA" stroke-width="16"></path>
+<path class="sw b" d="M96 194C95 135 100 75 104 34" stroke="#D9564F" stroke-width="15"></path>
+<g class="fish"><g><path d="M14 104l-7-5v10z" fill="#6B5BE0"></path><ellipse cx="22" cy="104" rx="9" ry="4.6" fill="#7466EA"></ellipse><path d="M24 99.6v8.8" stroke="#FFFFFF" stroke-width="2"></path><circle cx="28" cy="103" r="1" fill="#1E1B4B"></circle></g></g>
+<path class="sw c" d="M84 192C82 150 84 110 86 76" stroke="#E2665F" stroke-width="11" opacity=".9"></path>
+<path class="sw" d="M134 190C136 150 136 115 134 86" stroke="#E2736D" stroke-width="14"></path>
+</g>
+<circle cx="100" cy="100" r="80" fill="url(#ro-h)"></circle>
+<circle cx="100" cy="100" r="79.5" stroke="#D8C8F6" stroke-width="1.5" fill="none"></circle>
+<ellipse cx="72" cy="58" rx="22" ry="11" transform="rotate(-32 72 58)" fill="#FFFFFF" opacity=".45"></ellipse>
+</svg>
+<span style="font-size: 14px; color: #B8B8B8">Designing an AI assistant</span>
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.05; letter-spacing: -0.025em">Reef, an assistant that knows your piece</h2>
+<p style="margin: 0; color: #E4E4E4">Singers already ask ChatGPT and Gemini, but those tools don’t know their score, their part or their material. Reef does: it answers from the singer’s own material, in a private space where any question is welcome.</p>
+</div>
+<ul style="flex: 1 1 380px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; font-size: 16px; color: #E4E4E4">
+<li style="padding: 14px 0; border-top: 1px solid #3A3A3A">It works from your score, MIDI and notes, so answers fit your part.</li>
+<li style="padding: 14px 0; border-top: 1px solid #3A3A3A">A private space to ask anything, with no grades or judgement.</li>
+<li style="padding: 14px 0; border-top: 1px solid #3A3A3A">Every idea is labelled “Suggested”, with its source, such as “your MIDI file, bar 6”.</li>
+<li style="padding: 14px 0; border-top: 1px solid #3A3A3A">What it makes stays in the chat, so your practice plan stays yours.</li>
+<li style="padding: 14px 0; border-top: 1px solid #3A3A3A">It works alongside the conductor, helping you come to rehearsal prepared.</li>
+</ul>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px)">
+<h2 style="margin: 0 0 32px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); letter-spacing: -0.02em">The product</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px">
+<figure style="margin: 0"><img src="/assets/3c9dbe8d9459.webp" alt="Today screen: a short daily practice for Ave Verum Corpus, bars 5 to 8" style="display: block; width: 100%; aspect-ratio: 1600 / 1117; object-fit: cover; border-radius: 16px; border: 1px solid #DADADA"><figcaption style="margin-top: 10px; font-size: 14px; color: #3A3A3A">Today</figcaption></figure>
+<figure style="margin: 0"><img src="/assets/c0c8490b72d7.webp" alt="Score view with the bass line highlighted and a bar loop set" style="display: block; width: 100%; aspect-ratio: 1600 / 1117; object-fit: cover; border-radius: 16px; border: 1px solid #DADADA"><figcaption style="margin-top: 10px; font-size: 14px; color: #3A3A3A">Repertoire &amp; Piece info</figcaption></figure>
+<figure style="margin: 0"><img src="/assets/ebbf5ce3ff32.webp" alt="Reef answering a question about the leap in bar 6, with the source labelled" style="display: block; width: 100%; aspect-ratio: 1600 / 1117; object-fit: cover; border-radius: 16px; border: 1px solid #DADADA"><figcaption style="margin-top: 10px; font-size: 14px; color: #3A3A3A">Reef</figcaption></figure>
+</div>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px)">
+<h2 style="margin: 0 0 32px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); letter-spacing: -0.02em">The brand</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px clamp(32px, 5vw, 72px)">
+<div style="flex: 0 1 340px; min-width: 0; display: flex; align-items: center; justify-content: center"><div class="cl-anim" role="img" aria-label="ChoralLife logo animation: four coral notes spring out around a centre, “CoralLife” appears, and a falling h turns it into ChoralLife" style="width: 100%; max-width: 340px; container-type: inline-size"><svg viewBox="0 0 600 232" aria-hidden="true" style="display:block;width:100%;height:auto;overflow:visible"><g fill="#EE5A45" transform="translate(300 112) scale(0.892)"><g transform="translate(-2.22 -15.54)"><g class="cl-arm" style="animation-delay:0.0s"><g transform="translate(2.22 15.54)"><g transform="translate(0.00 -16.00) rotate(-17.72) scale(1.0) translate(-30.9 -82.2)"><path d="M1.99,52.14c-.95-3.36-1.59-6.65-1.88-10.08-.37-4.37.1-8.63,2.74-12.2,4.5-6.1,13.12-8.66,20.48-7.74,2.15.26,4.1.96,5.89,2.08s3.11,2.7,3.83,4.71c.53,1.47.77,2.95.88,4.53l.31,9.72,3.95-9.34,2.47-5.43c2.3-4.97,4.64-9.85,7.26-14.66l3.28-5.72c1.68-2.72,4.01-4.79,6.92-6.12,2.02-.93,4.08-1.49,6.33-1.74,6.14-.68,12.35.9,17.44,4.38,2.3,1.58,4.26,3.51,5.8,5.83,3.5,5.28,3.35,11.53.16,16.96-2.65,4.52-5.55,8.84-8.68,13.07s-6.09,7.93-9.32,11.77c-3.79,4.49-7.65,8.88-11.72,13.12s-8.19,8.36-12.52,12.3c-.87.79-1.77,1.37-2.79,1.93-2.68,1.49-5.6,2.34-8.66,2.66-5.23.56-10.63-.22-15.3-2.6-2.59-1.32-4.76-3.19-6.49-5.51C7.63,67.7,4.16,59.81,1.99,52.14Z M38.71,58.64l-1.93,4.41c-.25.55-.66,1.22-.98,1.15-.82-.16.68-6.01,1.11-7.59.97-3.58,2.1-7.08,3.38-10.59,2.99-8.19,6.4-16.16,10.19-24.01,1.67-3.47,4.23-8.53,6.49-11.42s5.63-4.18,9.25-4.36c4.13-.22,8.16.81,11.69,2.93,3.24,1.96,5.9,4.86,6.67,8.62.6,2.93-.4,5.8-2.64,7.76-2.55,2.23-6.16,2.92-9.55,2.65-4.19-.41-8.13-2.13-11.2-5.01-1.41-1.31-2.43-2.89-3.26-4.67-1.43,2.44-2.79,4.88-4.07,7.44l-3.54,7.06C46.22,41.46,42.38,49.94,38.71,58.64Z M22.26,75.16c-1.55-.73-2.79-1.87-3.93-3.13-3.77-4.2-6.75-10.39-8.79-15.68-1.9-4.91-3.53-10.63-3.76-15.88-.16-3.48.74-6.5,3.32-8.85,3.4-3.1,8.49-4.51,13.03-4.07,1.57.15,3.02.58,4.33,1.36,2.5,1.5,3.43,4.46,2.33,7.14-.68,1.68-1.85,2.99-3.3,4.11-4.13,2.99-10.07,4.44-14.91,2.2.35,5.86,1.86,11.46,3.77,16.87,1.07,3.01,2.29,5.88,3.73,8.74C19.31,70.46,20.67,72.74,22.26,75.16Z" fill-rule="evenodd"/></g></g></g></g><g transform="translate(15.17 -2.22)"><g class="cl-arm" style="animation-delay:0.1s"><g transform="translate(-15.17 2.22)"><g transform="translate(16.00 0.00) rotate(72.28) scale(1.0) translate(-30.9 -82.2)"><path d="M1.99,52.14c-.95-3.36-1.59-6.65-1.88-10.08-.37-4.37.1-8.63,2.74-12.2,4.5-6.1,13.12-8.66,20.48-7.74,2.15.26,4.1.96,5.89,2.08s3.11,2.7,3.83,4.71c.53,1.47.77,2.95.88,4.53l.31,9.72,3.95-9.34,2.47-5.43c2.3-4.97,4.64-9.85,7.26-14.66l3.28-5.72c1.68-2.72,4.01-4.79,6.92-6.12,2.02-.93,4.08-1.49,6.33-1.74,6.14-.68,12.35.9,17.44,4.38,2.3,1.58,4.26,3.51,5.8,5.83,3.5,5.28,3.35,11.53.16,16.96-2.65,4.52-5.55,8.84-8.68,13.07s-6.09,7.93-9.32,11.77c-3.79,4.49-7.65,8.88-11.72,13.12s-8.19,8.36-12.52,12.3c-.87.79-1.77,1.37-2.79,1.93-2.68,1.49-5.6,2.34-8.66,2.66-5.23.56-10.63-.22-15.3-2.6-2.59-1.32-4.76-3.19-6.49-5.51C7.63,67.7,4.16,59.81,1.99,52.14Z M38.71,58.64l-1.93,4.41c-.25.55-.66,1.22-.98,1.15-.82-.16.68-6.01,1.11-7.59.97-3.58,2.1-7.08,3.38-10.59,2.99-8.19,6.4-16.16,10.19-24.01,1.67-3.47,4.23-8.53,6.49-11.42s5.63-4.18,9.25-4.36c4.13-.22,8.16.81,11.69,2.93,3.24,1.96,5.9,4.86,6.67,8.62.6,2.93-.4,5.8-2.64,7.76-2.55,2.23-6.16,2.92-9.55,2.65-4.19-.41-8.13-2.13-11.2-5.01-1.41-1.31-2.43-2.89-3.26-4.67-1.43,2.44-2.79,4.88-4.07,7.44l-3.54,7.06C46.22,41.46,42.38,49.94,38.71,58.64Z M22.26,75.16c-1.55-.73-2.79-1.87-3.93-3.13-3.77-4.2-6.75-10.39-8.79-15.68-1.9-4.91-3.53-10.63-3.76-15.88-.16-3.48.74-6.5,3.32-8.85,3.4-3.1,8.49-4.51,13.03-4.07,1.57.15,3.02.58,4.33,1.36,2.5,1.5,3.43,4.46,2.33,7.14-.68,1.68-1.85,2.99-3.3,4.11-4.13,2.99-10.07,4.44-14.91,2.2.35,5.86,1.86,11.46,3.77,16.87,1.07,3.01,2.29,5.88,3.73,8.74C19.31,70.46,20.67,72.74,22.26,75.16Z" fill-rule="evenodd"/></g></g></g></g><g transform="translate(3.7 14.8)"><g class="cl-arm" style="animation-delay:0.2s"><g transform="translate(-3.7 -14.8)"><g transform="translate(0.00 16.00) rotate(162.28) scale(1.0) translate(-30.9 -82.2)"><path d="M1.99,52.14c-.95-3.36-1.59-6.65-1.88-10.08-.37-4.37.1-8.63,2.74-12.2,4.5-6.1,13.12-8.66,20.48-7.74,2.15.26,4.1.96,5.89,2.08s3.11,2.7,3.83,4.71c.53,1.47.77,2.95.88,4.53l.31,9.72,3.95-9.34,2.47-5.43c2.3-4.97,4.64-9.85,7.26-14.66l3.28-5.72c1.68-2.72,4.01-4.79,6.92-6.12,2.02-.93,4.08-1.49,6.33-1.74,6.14-.68,12.35.9,17.44,4.38,2.3,1.58,4.26,3.51,5.8,5.83,3.5,5.28,3.35,11.53.16,16.96-2.65,4.52-5.55,8.84-8.68,13.07s-6.09,7.93-9.32,11.77c-3.79,4.49-7.65,8.88-11.72,13.12s-8.19,8.36-12.52,12.3c-.87.79-1.77,1.37-2.79,1.93-2.68,1.49-5.6,2.34-8.66,2.66-5.23.56-10.63-.22-15.3-2.6-2.59-1.32-4.76-3.19-6.49-5.51C7.63,67.7,4.16,59.81,1.99,52.14Z M38.71,58.64l-1.93,4.41c-.25.55-.66,1.22-.98,1.15-.82-.16.68-6.01,1.11-7.59.97-3.58,2.1-7.08,3.38-10.59,2.99-8.19,6.4-16.16,10.19-24.01,1.67-3.47,4.23-8.53,6.49-11.42s5.63-4.18,9.25-4.36c4.13-.22,8.16.81,11.69,2.93,3.24,1.96,5.9,4.86,6.67,8.62.6,2.93-.4,5.8-2.64,7.76-2.55,2.23-6.16,2.92-9.55,2.65-4.19-.41-8.13-2.13-11.2-5.01-1.41-1.31-2.43-2.89-3.26-4.67-1.43,2.44-2.79,4.88-4.07,7.44l-3.54,7.06C46.22,41.46,42.38,49.94,38.71,58.64Z M22.26,75.16c-1.55-.73-2.79-1.87-3.93-3.13-3.77-4.2-6.75-10.39-8.79-15.68-1.9-4.91-3.53-10.63-3.76-15.88-.16-3.48.74-6.5,3.32-8.85,3.4-3.1,8.49-4.51,13.03-4.07,1.57.15,3.02.58,4.33,1.36,2.5,1.5,3.43,4.46,2.33,7.14-.68,1.68-1.85,2.99-3.3,4.11-4.13,2.99-10.07,4.44-14.91,2.2.35,5.86,1.86,11.46,3.77,16.87,1.07,3.01,2.29,5.88,3.73,8.74C19.31,70.46,20.67,72.74,22.26,75.16Z" fill-rule="evenodd"/></g></g></g></g><g transform="translate(-15.17 3.7)"><g class="cl-arm" style="animation-delay:0.3s"><g transform="translate(15.17 -3.7)"><g transform="translate(-16.00 0.00) rotate(252.28) scale(1.0) translate(-30.9 -82.2)"><path d="M1.99,52.14c-.95-3.36-1.59-6.65-1.88-10.08-.37-4.37.1-8.63,2.74-12.2,4.5-6.1,13.12-8.66,20.48-7.74,2.15.26,4.1.96,5.89,2.08s3.11,2.7,3.83,4.71c.53,1.47.77,2.95.88,4.53l.31,9.72,3.95-9.34,2.47-5.43c2.3-4.97,4.64-9.85,7.26-14.66l3.28-5.72c1.68-2.72,4.01-4.79,6.92-6.12,2.02-.93,4.08-1.49,6.33-1.74,6.14-.68,12.35.9,17.44,4.38,2.3,1.58,4.26,3.51,5.8,5.83,3.5,5.28,3.35,11.53.16,16.96-2.65,4.52-5.55,8.84-8.68,13.07s-6.09,7.93-9.32,11.77c-3.79,4.49-7.65,8.88-11.72,13.12s-8.19,8.36-12.52,12.3c-.87.79-1.77,1.37-2.79,1.93-2.68,1.49-5.6,2.34-8.66,2.66-5.23.56-10.63-.22-15.3-2.6-2.59-1.32-4.76-3.19-6.49-5.51C7.63,67.7,4.16,59.81,1.99,52.14Z M38.71,58.64l-1.93,4.41c-.25.55-.66,1.22-.98,1.15-.82-.16.68-6.01,1.11-7.59.97-3.58,2.1-7.08,3.38-10.59,2.99-8.19,6.4-16.16,10.19-24.01,1.67-3.47,4.23-8.53,6.49-11.42s5.63-4.18,9.25-4.36c4.13-.22,8.16.81,11.69,2.93,3.24,1.96,5.9,4.86,6.67,8.62.6,2.93-.4,5.8-2.64,7.76-2.55,2.23-6.16,2.92-9.55,2.65-4.19-.41-8.13-2.13-11.2-5.01-1.41-1.31-2.43-2.89-3.26-4.67-1.43,2.44-2.79,4.88-4.07,7.44l-3.54,7.06C46.22,41.46,42.38,49.94,38.71,58.64Z M22.26,75.16c-1.55-.73-2.79-1.87-3.93-3.13-3.77-4.2-6.75-10.39-8.79-15.68-1.9-4.91-3.53-10.63-3.76-15.88-.16-3.48.74-6.5,3.32-8.85,3.4-3.1,8.49-4.51,13.03-4.07,1.57.15,3.02.58,4.33,1.36,2.5,1.5,3.43,4.46,2.33,7.14-.68,1.68-1.85,2.99-3.3,4.11-4.13,2.99-10.07,4.44-14.91,2.2.35,5.86,1.86,11.46,3.77,16.87,1.07,3.01,2.29,5.88,3.73,8.74C19.31,70.46,20.67,72.74,22.26,75.16Z" fill-rule="evenodd"/></g></g></g></g></g></svg><div class="cl-word" aria-hidden="true"><span class="cl-c">C</span><span class="cl-hw"><span class="cl-h">h</span></span><span class="cl-o">oralLife</span></div></div></div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; max-width: 680px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 24px">The name</h3>
+<p style="margin: 0; color: #3A3A3A">ChoralLife plays on choral and coral. It began as the name of the WhatsApp group for the choristers in my thesis study, then became the brand. In the logo animation, “CoralLife” appears first, and a falling “h” turns it into ChoralLife.</p>
+<p style="margin: 0; color: #3A3A3A">A coral reef grows from small polyps building together, as a choir grows from single voices: slowly, in small steps. The assistant’s name carries the chain on: choral, coral, Reef.</p>
+<h3 style="margin: 8px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 24px">The symbol</h3>
+<p style="margin: 0; color: #3A3A3A">A hand-drawn coral tube, whose openings form quarter notes with their stems pointing down. The form turns four times around a centre, one arm for each voice of the choir: soprano, alto, tenor and bass. Because it’s asymmetric, it always seems to be turning slightly.</p>
+</div>
+</div>
+<dl style="margin: 40px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><dt style="font-size: 14px; color: #555555">Logotype</dt><dd style="margin: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Rethink Sans', 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; color: #141414">ChoralLife</span><span style="font-size: 15px; color: #3A3A3A">Rethink Sans SemiBold</span></dd></div>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><dt style="font-size: 14px; color: #555555">Colour</dt><dd style="margin: 0; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="display: flex; gap: 8px"><span style="width: 32px; height: 32px; border-radius: 50%; background: #EE5A45"></span><span style="width: 32px; height: 32px; border-radius: 50%; background: #EEEFF1; border: 1px solid #DADADA; box-sizing: border-box"></span><span style="width: 32px; height: 32px; border-radius: 50%; background: #FFFFFF; border: 1px solid #DADADA; box-sizing: border-box"></span><span style="width: 32px; height: 32px; border-radius: 50%; background: #141414"></span><span style="width: 32px; height: 32px; border-radius: 50%; background: #7466EA"></span></span><span style="font-size: 15px; color: #3A3A3A">Coral for the brand. A quiet interface of light grey, white cards and black, with purple as a second accent. On dark grounds the symbol turns white.</span></dd></div>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><dt style="font-size: 14px; color: #555555">Tone</dt><dd style="margin: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Rethink Sans', 'Inter Tight', sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; color: #141414">“Your choral life, in tune.”</span><span style="font-size: 15px; color: #3A3A3A">Warm, calm and never pushy.</span></dd></div>
+</dl>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
+<blockquote style="margin: 0; padding: 32px; background: #FFFFFF; border-radius: 16px; font-family: 'Inter Tight', sans-serif; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.3">“My choir should be using this as soon as possible. It’s a real need.”<footer style="margin-top: 12px; font-family: Inter, sans-serif; font-size: 14px; color: #555555">Participant, prototype interview · translated from Turkish</footer></blockquote>
+<blockquote style="margin: 0; padding: 32px; background: #FFFFFF; border-radius: 16px; font-family: 'Inter Tight', sans-serif; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.3">“Are you kidding? Having everything in one place is so good.”<footer style="margin-top: 12px; font-family: Inter, sans-serif; font-size: 14px; color: #555555">Participant, prototype interview · translated from Turkish</footer></blockquote>
+</section>
+
+<section style="padding-top: clamp(80px, 10vw, 128px); display: flex; flex-wrap: wrap; gap: 32px 64px">
+<h2 style="flex: 0 1 280px; margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.1; letter-spacing: -0.02em">Where it is now</h2>
+<div style="flex: 1 1 520px; max-width: 720px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0">The design concept is complete: product film, tablet and phone interfaces, brand and a live landing page. It hasn’t been built as software yet.</p>
+<a href="https://choral.life" style="align-self: flex-start; background: #141414; color: #F5F5F5; border-radius: 999px; padding: 14px 24px; font-weight: 500">Visit choral.life ↗</a>
+</div>
+</section>
+
+<section id="contact" style="margin-top: clamp(96px, 12vw, 160px); border-top: 1px solid #DADADA; padding: 40px 0 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+<a href="oireachtas.html" style="font-family: 'Inter Tight', sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 500">Next: Irish Parliament →</a>
+<a href="mailto:gurkayaydogmus@gmail.com" style="border-bottom: 1px solid currentColor">gurkayaydogmus@gmail.com</a>
+</section>
+
+<footer style="border-top: 1px solid #DADADA; padding: 24px 0 36px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #555555">
+<span>© 2026 Gürkay Aydoğmuş</span>
+<a href="https://linkedin.com/in/gurkayaydogmus/" style="color: #555555">LinkedIn ↗</a>
+</footer>
+
+
+</div>
+</div>
+
+<script>
+(function(){var h=document.querySelector('.site-head');if(!h)return;var last=window.scrollY;window.addEventListener('scroll',function(){var y=window.scrollY,d=y-last;if(Math.abs(d)<6)return;h.classList.toggle('head-hide',d>0&&y>120);last=y;},{passive:true});})();
+</script>
+</body>
+</html>
